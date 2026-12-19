@@ -1,6 +1,6 @@
 Name:		ifd-egate
 Version:	0.05
-Release:	4
+Release:	5
 Summary:	PC/SC drivers for USB egate smart cart readers
 License:	BSD or LGPLv2+
 Group:		System/Libraries
@@ -23,9 +23,9 @@ the egate smartcard readers through the PC/SC Lite resource manager
 %prep
 rm -rf %{buildroot}
 %setup -q
-%patch0 -p1
-%patch1 -p0
-%patch2 -p0
+%patch 0 -p1
+%patch 1 -p0
+%patch 2 -p0
 
 %build
 %make
